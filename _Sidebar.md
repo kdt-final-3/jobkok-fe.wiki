@@ -17,4 +17,4 @@
 # 5.🏃 정기회고
 - [정기회고란?](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0%EB%9E%80%3F)
 - [첫번째 정기회고](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0)
-- [두번째 정기회고]()
+- [두번째 정기회고](https://github.com/kdt-final-3/jobkok-fe/wiki/%EB%91%90%EB%B2%88%EC%A7%B8-%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0)
