@@ -1,0 +1,20 @@
+# 1.[🏠Home](https://github.com/kdt-final-3/jobkok-fe/wiki)
+[Home 바로가기](https://github.com/kdt-final-3/jobkok-fe/wiki)
+
+# 2.프론트 컨벤션
+
+# 3.🤝 공통 협업 자료
+- [팀 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [용어 정리]()
+- [와이어프레임]
+- [기능명세서]
+- [배포사이트 페이지별 주소]
+- [API 문서]
+- [최종발표 대폰]
+
+# 4.☕️회의록
+
+# 5.🏃정기회고
+- [정기회고란?](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0%EB%9E%80%3F)
+- [첫번째 정기회고]
+- [두번째 정기회고]
