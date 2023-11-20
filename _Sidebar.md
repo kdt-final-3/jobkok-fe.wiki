@@ -7,10 +7,10 @@
 - [팀 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [용어 정리]()
 - [와이어프레임]
-- [기능명세서]
-- [배포사이트 페이지별 주소]
-- [API 문서]
-- [최종발표 대폰]
+- [기능명세서](https://docs.google.com/presentation/d/1y-xGpQqLOvE7_5N2uY6YksY8fAjTo0eMtN4zmSugWKs/edit?usp=sharing)
+- [배포사이트 페이지별 주소](https://docs.google.com/spreadsheets/d/1RH98S_zbFmmid06yR_0oi6JbMVfp8s-pghVNkajxLFI/edit?usp=sharing)
+- [API 문서](https://documenter.getpostman.com/view/24197090/2s93K1qzkt#5a68827b-7a83-4c38-b831-ec614a959616)
+- [최종발표 대본](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C-%EB%8C%80%EB%B3%B8)
 
 # 4.☕️ 회의록
 
