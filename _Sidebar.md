@@ -2,6 +2,9 @@
 [Home 바로가기](https://github.com/kdt-final-3/jobkok-fe/wiki)
 
 # 2.⚒️ 프론트
+## 2.1 컨벤션
+## 2.2 데일리스크럼
+## 2.3 자료공유
 
 # 3.👥 팀전체
 ## 3.1 🤝 협업 자료
