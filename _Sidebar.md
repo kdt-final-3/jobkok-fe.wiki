@@ -2,13 +2,17 @@
 [Home 바로가기](https://github.com/kdt-final-3/jobkok-fe/wiki)
 
 # 2.⚒️ 프론트엔드
-## 2.1 컨벤션
+## 2.1 협업자료
 - [커뮤니케이션 방식](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D)
 - [개발 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 2.2 데일리스크럼
 ## 2.3 회의록
-## 2.4 자료공유
+## 2.4 기타자료
+- [230314 멘토링 요청서]
+- [230327 멘토링 요청서]
+- [230405 멘토링 요청서]
+- [읽어보면 좋을 자료]
 
 # 3.👥 팀전체
 ## 3.1 🤝 협업 자료
@@ -19,8 +23,7 @@
 - [배포사이트 페이지별 주소](https://docs.google.com/spreadsheets/d/1RH98S_zbFmmid06yR_0oi6JbMVfp8s-pghVNkajxLFI/edit?usp=sharing)
 - [API 문서](https://documenter.getpostman.com/view/24197090/2s93K1qzkt#5a68827b-7a83-4c38-b831-ec614a959616)
 - [최종발표 대본](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C-%EB%8C%80%EB%B3%B8)
-## 3.2 📝 회의록
-## 3.3 🏃 정기회고
+## 3.2 🏃 정기회고
 - [정기회고란?](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0%EB%9E%80%3F)
 - [첫번째 정기회고](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0)
 - [두번째 정기회고](https://github.com/kdt-final-3/jobkok-fe/wiki/%EB%91%90%EB%B2%88%EC%A7%B8-%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0)
