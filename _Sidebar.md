@@ -39,6 +39,7 @@
 ## 3.1 🤝 협업 자료
 - [팀 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [용어 정리](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC)
+- [기획 발표 자료](https://drive.google.com/file/d/1vtG5AK3_FA85vOVU3i6dhCilRZuqc9s6/view?usp=sharing)
 - [와이어프레임 1,2차](https://www.figma.com/file/cwj61XMIUIwMpnkHX0a4cq/%5B3%EC%A1%B0%5D-%EC%B5%9C%EC%A2%85%EB%94%94%EC%9E%90%EC%9D%B8-%EC%A0%9C%EC%B6%9C%EB%A7%81%ED%81%AC?type=design&node-id=0%3A1&mode=dev)
 - [기능명세서](https://docs.google.com/presentation/d/1y-xGpQqLOvE7_5N2uY6YksY8fAjTo0eMtN4zmSugWKs/edit?usp=sharing)
 - [배포사이트 페이지별 주소](https://docs.google.com/spreadsheets/d/1RH98S_zbFmmid06yR_0oi6JbMVfp8s-pghVNkajxLFI/edit?usp=sharing)
