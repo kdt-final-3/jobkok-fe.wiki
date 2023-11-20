@@ -1,4 +1,4 @@
-# 1.[🏠Home](https://github.com/kdt-final-3/jobkok-fe/wiki)
+# 1.[🏠 Home](https://github.com/kdt-final-3/jobkok-fe/wiki)
 [Home 바로가기](https://github.com/kdt-final-3/jobkok-fe/wiki)
 
 # 2.프론트 컨벤션
@@ -12,9 +12,9 @@
 - [API 문서]
 - [최종발표 대폰]
 
-# 4.☕️회의록
+# 4.☕️ 회의록
 
-# 5.🏃정기회고
+# 5.🏃 정기회고
 - [정기회고란?](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EA%B3%A0%EB%9E%80%3F)
 - [첫번째 정기회고]
 - [두번째 정기회고]
