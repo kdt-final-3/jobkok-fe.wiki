@@ -1,7 +1,7 @@
 # 1.[🏠 Home](https://github.com/kdt-final-3/jobkok-fe/wiki)
 [Home 바로가기](https://github.com/kdt-final-3/jobkok-fe/wiki)
 
-# 2.프론트 컨벤션
+# 2.⚒️ 프론트 컨벤션
 
 # 3.🤝 공통 협업 자료
 - [팀 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
