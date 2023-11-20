@@ -5,7 +5,7 @@
 
 # 3.🤝 공통 협업 자료
 - [팀 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [용어 정리]()
+- [용어 정리](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC)
 - [와이어프레임]
 - [기능명세서](https://docs.google.com/presentation/d/1y-xGpQqLOvE7_5N2uY6YksY8fAjTo0eMtN4zmSugWKs/edit?usp=sharing)
 - [배포사이트 페이지별 주소](https://docs.google.com/spreadsheets/d/1RH98S_zbFmmid06yR_0oi6JbMVfp8s-pghVNkajxLFI/edit?usp=sharing)
