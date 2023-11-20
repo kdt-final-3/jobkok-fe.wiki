@@ -3,6 +3,9 @@
 
 # 2.⚒️ 프론트
 ## 2.1 컨벤션
+- [커뮤니케이션 방식](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D)
+- [개발 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## 2.2 데일리스크럼
 ## 2.3 회의록
 ## 2.4 자료공유
