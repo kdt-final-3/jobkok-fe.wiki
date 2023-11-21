@@ -21,10 +21,10 @@
 - [2023.03.27 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.27-13%EC%8B%9C)
 - [2023.03.28 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.28-13%EC%8B%9C)
 - [2023.03.29 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.29-13%EC%8B%9C)
-- [2023.03.30 13시]
-- [2023.03.31 13시]
-- [2023.04.03 13시]
-- [2023.04.04 13시]
+- [2023.03.30 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.30-13%EC%8B%9C)
+- [2023.03.31 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.31-13%EC%8B%9C)
+- [2023.04.03 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.04.03-13%EC%8B%9C)
+- [2023.04.04 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.04.04-13%EC%8B%9C)
 - [2023.04.05 13시]
 - [2023.04.06 13시]
 - [2023.04.07 13시]
