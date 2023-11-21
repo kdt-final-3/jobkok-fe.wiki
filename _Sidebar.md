@@ -31,8 +31,8 @@
 
 ## 2.4 기타자료
 - [230314 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230314-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
-- [230327 멘토링 요청서]
-- [230405 멘토링 요청서]
+- [230327 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230327-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
+- [230405 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230405-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
 - [읽어보면 좋을 자료](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%9D%BD%EC%96%B4%EB%B3%B4%EB%A9%B4-%EC%A2%8B%EC%9D%84-%EC%9E%90%EB%A3%8C)
 
 # 3.👥 팀전체
