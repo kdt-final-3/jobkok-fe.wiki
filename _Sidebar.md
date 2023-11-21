@@ -6,16 +6,7 @@
 - [커뮤니케이션 방식](https://github.com/kdt-final-3/jobkok-fe/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D)
 - [개발 컨벤션](https://github.com/kdt-final-3/jobkok-fe/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 2.2 회의록
-- [2023.03.03 16시 프론트]
-- [2023.03.07 14시 프론트]
-- [2023.03.08 16시 프론트]
-- [2023.03.09 14시 40분 프론트]
-- [2023.03.13 22시 프론트]
-- [2023.03.16 15시 프론트]
-- [2023.03.20 15시 30분 프론트]
-
-## 2.3 데일리스크럼
+## 2.2 데일리스크럼
 - [2023.03.23 13시 10분](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.23-13%EC%8B%9C-10%EB%B6%84)
 - [2023.03.24 13시 10분](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.24-13%EC%8B%9C-10%EB%B6%84)
 - [2023.03.27 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.03.27-13%EC%8B%9C)
@@ -29,7 +20,7 @@
 - [2023.04.06 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.04.06-13%EC%8B%9C)
 - [2023.04.07 13시](https://github.com/kdt-final-3/jobkok-fe/wiki/2023.04.07-13%EC%8B%9C)
 
-## 2.4 기타자료
+## 2.3 기타자료
 - [230314 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230314-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
 - [230327 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230327-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
 - [230405 멘토링 요청서](https://github.com/kdt-final-3/jobkok-fe/wiki/230405-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9A%94%EC%B2%AD%EC%84%9C)
